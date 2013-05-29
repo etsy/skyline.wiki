@@ -3,7 +3,7 @@
 * redis
 * hiredis
 * numpy
-* statsmodels
+* scipy
 * python-daemon
 * msgpack
 * statsmodels
