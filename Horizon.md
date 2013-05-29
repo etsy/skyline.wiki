@@ -1,0 +1,1 @@
+The Horizon service is responsible for collecting, cleaning, and formatting incoming data.
