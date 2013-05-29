@@ -1,1 +1,1 @@
-Welcome to the skyline wiki!
+Skyline is a real time anomaly detection system.
