@@ -1,1 +1,0 @@
-Skyline is a real time anomaly detection system.
