@@ -40,6 +40,4 @@
 * Default unix socket is set to /tmp/redis.sock. Make sure Redis has permissions to write - try `sudo redis-server redis.conf`
 
 ### Hey! Nothing's happening!
-Of course not. You've got no data! For a quick and easy test seeder, run `python tests/data-seed.py`. For real data, you have some options:
-(UDP Stream)
-(Graphite Stream)
+Of course not. You've got no data! For a quick and easy test seeder, run `python tests/data-seed.py`. For real data, you have some options - see [Data Flows](wiki/Data%20Flows)
