@@ -1,1 +1,0 @@
-The Skyline service is responsible for analyzing collected data.
