@@ -1,6 +1,36 @@
 You currently have two options to get data into Skyline, via the Horizon service:
 
-### UDP strings
-
-
 ### TCP pickles
+
+Horizon was designed to support a stream of pickles from the Graphite carbon-relay service, over port 2014. Carbon relay is a feature of Graphite that immediately forwards all incoming metrics to another Graphite instance, for redundancy. In order to access this stream, you simply need to point the carbon relay service to the box where Horizon is running.
+
+relay-rules.conf:
+<code>
+[all]
+pattern = .*
+destinations = 127.0.0.1:2014, <YOUR_GRAPHITE_HOST>:2014
+
+[default]
+default = true
+destinations = 127.0.0.1:2014:a, <YOUR_GRAPHITE_HOST>:2014:a
+</code>
+
+carbon.conf:
+<code>
+[relay]
+RELAY_METHOD = rules
+DESTINATIONS = 127.0.0.1:2014, <YOUR_GRAPHITE_HOST>:2014
+USE_FLOW_CONTROL = False
+MAX_QUEUE_SIZE = 5000
+</code>
+
+A quick note about the carbon agents:
+Carbon-relay is meant to be the primary metrics listener. The 127.0.0.1 destinations in the settings tell it to relay all metrics locally, to a carbon-cache instance that is presumably running. If you are currently running carbon-cache as your primary listener, you will need to switch it so carbon-relay is primary listener.
+
+Note the small MAX_QUEUE_SIZE - in older versions of Graphite, issues can arise when a relayed host goes down. The queue will fill up, and then when the relayed host starts listening again, Carbon will attempt to flush the entire queue. This can block the event loop and crash Carbon. A small queue size prevents this behavior.
+
+See [http://graphite.readthedocs.org/en/1.0/carbon-daemons.html](the docs) for a primer on Carbon relay.
+
+### UDP messagepack
+
+Horizon also accepts metrics in the form of messagepack encoded strings over UDP, on port 2015. The format is `<metric name> <timestamp> <value>`. Simply encode your metrics as messagepack and send them on their way.
