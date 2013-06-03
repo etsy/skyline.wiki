@@ -4,4 +4,4 @@ Skyline is a real time anomaly detection system.
 [Setup](wiki/Setup)  
 [Data Flows](wiki/Data-Flows)  
 [Horizon agent](wiki/Horizon)  
-[Skyline agent](wiki/Skyline)  
+[Analyzer agent](wiki/Analyzer)  
