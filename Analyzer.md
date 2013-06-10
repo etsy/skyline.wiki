@@ -5,8 +5,8 @@ Skyline was designed to handle a very large number of metrics, for which picking
 The algorithms were designed to be very easy to extend or modify. They are located in algorithms.py. To add an algorithm to the ensemble, simply define your algorithm and add the name of your algorithm settings.ALGORITHMS. Make sure your algorithm returns either True or False.
 
 ### Explanation of Exceptions:
-TooShort: The timeseries was too short, as defined in settings.MIN_TOLERABLE_LENGTH
-Incomplete: The timeseries was less than settings.FULL_DURATION seconds long
-Stale: The timeseries has not received a new metric in more than settings.STALE_PERIOD seconds
-Boring: The timeseries has been the same value for the past settings.MAX_TOLERABLE_BOREDOM seconds
-Other: There's probably an error in your code, if you've been making changes.
+__TooShort__: The timeseries was too short, as defined in settings.MIN_TOLERABLE_LENGTH  
+__Incomplete__: The timeseries was less than settings.FULL_DURATION seconds long  
+__Stale__: The timeseries has not received a new metric in more than settings.STALE_PERIOD seconds  
+__Boring__: The timeseries has been the same value for the past settings.MAX_TOLERABLE_BOREDOM seconds  
+__Other__: There's probably an error in your code, if you've been making changes.  
