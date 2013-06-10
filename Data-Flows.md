@@ -8,18 +8,18 @@ relay-rules.conf:
 ```
 [all]
 pattern = .*
-destinations = 127.0.0.1:2014, <YOUR_GRAPHITE_HOST>:2014
+destinations = 127.0.0.1:2014, <YOUR_SKYLINE_HOST>:2014
 
 [default]
 default = true
-destinations = 127.0.0.1:2014:a, <YOUR_GRAPHITE_HOST>:2014:a
+destinations = 127.0.0.1:2014:a, <YOUR_SKYLINE_HOST>:2014:a
 ```
 
 carbon.conf:
 ```
 [relay]
 RELAY_METHOD = rules
-DESTINATIONS = 127.0.0.1:2014, <YOUR_GRAPHITE_HOST>:2014
+DESTINATIONS = 127.0.0.1:2014, <YOUR_SKYLINE_HOST>:2014
 USE_FLOW_CONTROL = False
 MAX_QUEUE_SIZE = 5000
 ```
