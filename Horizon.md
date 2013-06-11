@@ -2,7 +2,7 @@ The Horizon service is responsible for collecting, cleaning, and formatting inco
 
 ### Listeners
 
-Listeners are responsible for listening to incoming data. There are currently two types: a TCP-pickle listener on port 2024, and a UDP-messagepack listener on port 2025. The Listeners are easily extendible. Once they read a metric from their respective sockets, they put it on a shared queue that the Workers read from. For more on the Listeners, see [data flows](wiki/Data-Flows).
+Listeners are responsible for listening to incoming data. There are currently two types: a TCP-pickle listener on port 2024, and a UDP-messagepack listener on port 2025. The Listeners are easily extendible. Once they read a metric from their respective sockets, they put it on a shared queue that the Workers read from. For more on the Listeners, see [data flows](Data-Flows).
 
 ### Workers
 
