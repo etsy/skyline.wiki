@@ -1,0 +1,18 @@
+Okay, so you've got everything all set up, data is flowing through, and...what? You can't consume everything on time? Allow me to help:
+
+1. Try increasing `settings.CHUNK_SIZE` - this increases the size of a chunk of metrics that gets added onto the queue. Bigger chunks == smaller network traffic.
+
+2. Try increasing `settings.WORKER_PROCESSES` - this will add more workers to consume metrics off the queue and insert them into Redis.
+
+3. Try decreasing `settings.ANALYZER_PROCESSES` - this all runs on one box (for now), so share the resources!
+
+4. Still can't fix the performance? Try reducing your `settings.FULL_DURATION`. If this is set to be too long, Redis will buckle under the pressure.
+
+5. Is your analyzer taking too long? Maybe you need to make your algorithms faster, or use fewer algorithms in your ensemble.
+
+At Etsy, we have a flow of about 250k metrics every ten seconds. We use a 32 core Sandy Bridge box, with 96 gb of memory. Here are our relevant settings:
+
+CHUNK_SIZE: 7000
+WORKER_PROCESSES: 2
+ANALYZER_PROCESSES: 25
+FULL_DURATION: 86400
