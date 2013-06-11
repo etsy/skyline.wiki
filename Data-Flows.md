@@ -4,6 +4,8 @@ You currently have two options to get data into Skyline, via the Horizon service
 
 Horizon was designed to support a stream of pickles from the Graphite carbon-relay service, over port 2024 by default. Carbon relay is a feature of Graphite that immediately forwards all incoming metrics to another Graphite instance, for redundancy. In order to access this stream, you simply need to point the carbon relay service to the box where Horizon is running.
 
+Here are example Carbon configuration snippets:
+
 relay-rules.conf:
 ```
 [all]
