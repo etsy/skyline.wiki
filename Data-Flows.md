@@ -2,7 +2,7 @@ You currently have two options to get data into Skyline, via the Horizon service
 
 ### TCP pickles
 
-Horizon was designed to support a stream of pickles from the Graphite carbon-relay service, over port 2024 by default. Carbon relay is a feature of Graphite that immediately forwards all incoming metrics to another Graphite instance, for redundancy. In order to access this stream, you simply need to point the carbon relay service to the box where Horizon is running.
+Horizon was designed to support a stream of pickles from the Graphite carbon-relay service, over port 2024 by default. Carbon relay is a feature of Graphite that immediately forwards all incoming metrics to another Graphite instance, for redundancy. In order to access this stream, you simply need to point the carbon relay service to the box where Horizon is running. In this way, Carbon-relay just thinks it's relaying to another Graphite instance. In reality, it's relaying to Skyline.
 
 Here are example Carbon configuration snippets:
 
@@ -33,6 +33,11 @@ Note the small MAX_QUEUE_SIZE - in older versions of Graphite, issues can arise 
 
 See [http://graphite.readthedocs.org/en/1.0/carbon-daemons.html](the docs) for a primer on Carbon relay.
 
+Of course, you don't need Graphite to use this listener - as long as you pack and pickle your data correctly (you'll need to look at the source code for the exact protocol), you'll be able to stream to this listener.
+
 ### UDP messagepack
 
 Horizon also accepts metrics in the form of messagepack encoded strings over UDP, on port 2025. The format is `<metric name> <timestamp> <value>`. Simply encode your metrics as messagepack and send them on their way.
+
+### Adding a Listener
+If neither of these listeners are acceptable, it's easy enough to extend them. Add a method in listen.py and add a line in the horizon-agent that points to your new listener.
