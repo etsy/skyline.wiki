@@ -2,8 +2,9 @@
 [Data Flows](wiki/Data-Flows)  
 [Horizon agent](wiki/Horizon)  
 [Analyzer agent](wiki/Analyzer)  
-[Redis integration](wiki/Redis-Integration)
-[Tuning tips](wiki/Tuning-tips)  
+[Redis integration](wiki/Redis-Integration)  
+[Tuning tips](wiki/Tuning-tips)
+
 
 ### Overview:
 
