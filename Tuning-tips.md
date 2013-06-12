@@ -10,7 +10,7 @@ Okay, so you've got everything all set up, data is flowing through, and...what? 
 
 5. Is your analyzer taking too long? Maybe you need to make your algorithms faster, or use fewer algorithms in your ensemble.
 
-At Etsy, we have a flow of about 250k metrics every ten seconds. We use a 32 core Sandy Bridge box, with 96 gb of memory. Here are our relevant settings:
+At Etsy, we have a flow of about 250k metrics coming in every ten seconds. We use a 32 core Sandy Bridge box, with 96 gb of memory. Here are our relevant settings:
 
 ```
 CHUNK_SIZE: 7000  
