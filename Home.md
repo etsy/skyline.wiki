@@ -1,5 +1,5 @@
 ### Contents:
-[Data Flows](wiki/Data-Flows)  
+[Getting Data Into Skyline](wiki/Getting-Data-Into-Skyline)  
 [Horizon agent](wiki/Horizon)  
 [Analyzer agent](wiki/Analyzer)  
 [Redis integration](wiki/Redis-Integration)  
