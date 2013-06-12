@@ -31,7 +31,7 @@ Carbon-relay is meant to be the primary metrics listener. The 127.0.0.1 destinat
 
 Note the small MAX_QUEUE_SIZE - in older versions of Graphite, issues can arise when a relayed host goes down. The queue will fill up, and then when the relayed host starts listening again, Carbon will attempt to flush the entire queue. This can block the event loop and crash Carbon. A small queue size prevents this behavior.
 
-See [http://graphite.readthedocs.org/en/1.0/carbon-daemons.html](the docs) for a primer on Carbon relay.
+See [the docs](http://graphite.readthedocs.org/en/1.0/carbon-daemons.html) for a primer on Carbon relay.
 
 Of course, you don't need Graphite to use this listener - as long as you pack and pickle your data correctly (you'll need to look at the source code for the exact protocol), you'll be able to stream to this listener.
 
