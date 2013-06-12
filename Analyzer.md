@@ -4,9 +4,9 @@ The Analyzer service is responsible for analyzing collected data. It has a very 
 
 Skyline was designed to handle a very large number of metrics, for which picking models by hand would prove infeasible. As such, Skyline relies upon the consensus of an ensemble of a few different algorithms. If the majority of algorithms agree that any given metric is anomalous, the metric will be classified as anomalous, and will be surfaced to the webapp.
 
-Currently, Skyline does not come with very many algorithmic batteries included. This is by design. We have included a few algorithms to get you started, but you are not obligated to use them and are encouraged to extend them to accomodate your particular data. Indeed, you are ultimately responsible for using the proper statistical tools the correct way with respect to your data. Of course, we welcome all pull requests containing additional algorithms to make this tool as robust as possible.
+Currently, Skyline does not come with very many algorithmic batteries included. This is by design. We have included a few algorithms to get you started, but you are not obligated to use them and are encouraged to extend them to accomodate your particular data. Indeed, you are ultimately responsible for using the proper statistical tools the correct way with respect to your data. 
 
-To this end, the algorithms were designed to be very easy to extend and modify. All algorithms are located in algorithms.py. To add an algorithm to the ensemble, simply define your algorithm and add the name of your algorithm `settings.ALGORITHMS`. Make sure your algorithm returns either True or False, and be sure to update the `settings.CONSENSUS` setting appropriately.
+Of course, we welcome all pull requests containing additional algorithms to make this tool as robust as possible. To this end, the algorithms were designed to be very easy to extend and modify. All algorithms are located in algorithms.py. To add an algorithm to the ensemble, simply define your algorithm and add the name of your algorithm `settings.ALGORITHMS`. Make sure your algorithm returns either True or False, and be sure to update the `settings.CONSENSUS` setting appropriately.
 
 ### Explanation of Exceptions:
 
