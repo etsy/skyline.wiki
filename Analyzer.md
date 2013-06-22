@@ -8,6 +8,9 @@ Currently, Skyline does not come with very many algorithmic batteries included. 
 
 Of course, we welcome all pull requests containing additional algorithms to make this tool as robust as possible. To this end, the algorithms were designed to be very easy to extend and modify. All algorithms are located in algorithms.py. To add an algorithm to the ensemble, simply define your algorithm and add the name of your algorithm `settings.ALGORITHMS`. Make sure your algorithm returns either True or False, and be sure to update the `settings.CONSENSUS` setting appropriately.
 
+### Algorithm philosophy
+The basic algorithm is based on 3-sigma, derived from Shewhart's [statistical process control](http://en.wikipedia.org/wiki/Statistical_process_control). However, you are not limited to 3-sigma based algorithms if you don't want to use them - as long as you return a boolean, you can add any sort of algorithm you like to run on timeseries and vote.
+
 ### Explanation of Exceptions:
 
 __TooShort__: The timeseries was too short, as defined in `settings.MIN_TOLERABLE_LENGTH`  
