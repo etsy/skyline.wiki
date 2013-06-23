@@ -4,6 +4,7 @@
 [Analyzer agent](wiki/Analyzer)  
 [Redis integration](wiki/Redis-Integration)  
 [Tuning tips](wiki/Tuning-tips)
+[Chef Cookbooks and Installation Tips](wiki/Chef-Cookbooks-and-Installation-Tips)
 
 
 ### Overview:
