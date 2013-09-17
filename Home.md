@@ -1,11 +1,11 @@
 ### Contents:
-[Getting Data Into Skyline](wiki/Getting-Data-Into-Skyline)  
-[Horizon agent](wiki/Horizon)  
-[Analyzer agent](wiki/Analyzer)  
-[Redis integration](wiki/Redis-Integration)  
-[Tuning tips](wiki/Tuning-tips)  
-[Chef Cookbooks and Installation Tips](wiki/Chef-Cookbooks-and-Installation-Tips)
-[Debian Installation Tips](wiki/Debian-Instalation-Tips)
+* [Getting Data Into Skyline](wiki/Getting-Data-Into-Skyline)  
+* [Horizon agent](wiki/Horizon)  
+* [Analyzer agent](wiki/Analyzer)  
+* [Redis integration](wiki/Redis-Integration)  
+* [Tuning tips](wiki/Tuning-tips)  
+* [Chef Cookbooks and Installation Tips](wiki/Chef-Cookbooks-and-Installation-Tips)
+* [Debian and Vagrant Installation Tips](wiki/Debian-and-Vagrant-Instalation-Tips)
 
 ### Overview:
 
