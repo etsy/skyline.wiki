@@ -5,7 +5,7 @@
 * [Redis integration](wiki/Redis-Integration)  
 * [Tuning tips](wiki/Tuning-tips)  
 * [Chef Cookbooks and Installation Tips](wiki/Chef-Cookbooks-and-Installation-Tips)
-* [Debian and Vagrant Installation Tips](wiki/Debian-and-Vagrant-Instalation-Tips)
+* [Debian and Vagrant Installation Tips](wiki/Debian-and-Vagrant-Installation-Tips)
 
 ### Overview:
 
