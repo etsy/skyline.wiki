@@ -86,5 +86,5 @@ vim src/settings.py
 And change the IP to listen on host's requests.
 
 ```
-WEBAPP_IP = ‘0.0.0.0'
+WEBAPP_IP = '0.0.0.0'
 ```
