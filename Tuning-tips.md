@@ -10,11 +10,13 @@ Okay, so you've got everything all set up, data is flowing through, and...what? 
 
 5. Is your analyzer taking too long? Maybe you need to make your algorithms faster, or use fewer algorithms in your ensemble.
 
-At Etsy, we have a flow of about 5k metrics coming in every second (with 250k distinct metrics). We use a 32 core Sandy Bridge box, with 96 gb of memory. Here are our relevant settings:
+6. Reduce your metrics! If you're using StatsD, it will spit out lots of variations for each metric (sum, median, lower, upper, etc). These are largely identical, so it might be worth it to put them in settings.SKIP_LIST.
+
+At Etsy, we have a flow of about 5k metrics coming in every second (with 250k distinct metrics). We use a 32 core Sandy Bridge box, with 64 gb of memory. Here are our relevant settings:
 
 ```
 CHUNK_SIZE: 7000  
-WORKER_PROCESSES: 2  
+WORKER_PROCESSES: 2
 ANALYZER_PROCESSES: 25  
 FULL_DURATION: 86400  
 ```
