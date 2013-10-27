@@ -12,6 +12,8 @@ Okay, so you've got everything all set up, data is flowing through, and...what? 
 
 6. Reduce your metrics! If you're using StatsD, it will spit out lots of variations for each metric (sum, median, lower, upper, etc). These are largely identical, so it might be worth it to put them in settings.SKIP_LIST.
 
+7. Disable Oculus - if you set settings.OCULUS_HOST to '', Skyline will not write metrics into the `mini.` namespace - this should result in dramatic speed improvements.
+
 At Etsy, we have a flow of about 5k metrics coming in every second on average (with 250k distinct metrics). We use a 32 core Sandy Bridge box, with 64 gb of memory. We experience bursts of up to 70k TPS on Redis. Here are our relevant settings:
 
 ```
