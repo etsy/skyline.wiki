@@ -37,7 +37,7 @@ Of course, you don't need Graphite to use this listener - as long as you pack an
 
 ### UDP messagepack
 
-Horizon also accepts metrics in the form of messagepack encoded strings over UDP, on port 2025. The format is `<metric name> <timestamp> <value>`. Simply encode your metrics as messagepack and send them on their way.
+Horizon also accepts metrics in the form of messagepack encoded strings over UDP, on port 2025. The format is `[<metric name>, [<timestamp>, <value>]]`. Simply encode your metrics as messagepack and send them on their way.
 
 ### Adding a Listener
 If neither of these listeners are acceptable, it's easy enough to extend them. Add a method in listen.py and add a line in the horizon-agent that points to your new listener.
