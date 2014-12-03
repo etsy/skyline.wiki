@@ -6,6 +6,7 @@
 * [Tuning tips](wiki/Tuning-tips)  
 * [Chef Cookbooks and Installation Tips](wiki/Chef-Cookbooks-and-Installation-Tips)
 * [Debian and Vagrant Installation Tips](wiki/Debian-and-Vagrant-Installation-Tips)
+* [Puppet module and Installation Tips](wiki/Puppet-Modules-and-Installation-Tips)
 
 ### Overview:
 
